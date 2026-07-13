@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# ingestion raw data (large, re-fetchable)
+ingestion/raw/
+
+# generated corpus statistics (rebuild via ingestion/build_idf.py)
+src/embedding/idf_stats.json
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
