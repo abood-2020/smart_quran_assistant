@@ -19,6 +19,7 @@ from src.config import get_settings
 from src.db.session import get_db
 from src.embedding.factory import get_embedding_client
 from src.middleware.rate_limiter import enforce_rate_limit
+from src.security.api_keys import require_api_key
 
 router = APIRouter(prefix="/v1/assistant", tags=["assistant"])
 
@@ -90,13 +91,18 @@ async def ask(request: AskRequest, session: AsyncSession = Depends(get_db)) -> A
     return response
 
 
-@router.post("/debug-retrieval", response_model=DebugRetrievalResponse)
+@router.post(
+    "/debug-retrieval", response_model=DebugRetrievalResponse, dependencies=[Depends(require_api_key)]
+)
 async def debug_retrieval(
     request: DebugRetrievalRequest, session: AsyncSession = Depends(get_db)
 ) -> DebugRetrievalResponse:
     """Development-only diagnostic endpoint — bypasses guardrails/cache/rate-limit
-    on purpose so it always reflects raw retrieval behavior. Remove or protect
-    behind auth before any non-local deployment."""
+    on purpose so it always reflects raw retrieval behavior. Protected by
+    src.security.api_keys.require_api_key (request-security hardening task,
+    Part 26) — a no-op locally while API_AUTH_ENABLED=false (the default),
+    but requires a valid API key once that's set to true for any non-local
+    deployment. See docs/tafsir-security.md."""
     settings = get_settings()
     embedder = get_embedding_client()
     results = await retrieve(session, query=request.question, lang=request.lang, top_k=request.top_k)

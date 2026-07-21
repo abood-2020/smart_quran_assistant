@@ -16,13 +16,18 @@ class StubEmbeddingClient(EmbeddingClient):
     sentence-transformers model for genuine semantic search.
     """
 
+    provider_name = "stub"
+    model_name = "stub"
+
     def __init__(self, dimension: int = 768):
         self.dimension = dimension
         stats = load_idf_stats()
         self._idf: dict[str, float] = stats["idf"]
         self._max_idf: float = stats["max_idf"]
 
-    async def embed_texts(self, texts: list[str]) -> list[list[float]]:
+    async def embed_texts(self, texts: list[str], *, task_type: str | None = None) -> list[list[float]]:
+        # task_type is accepted for interface compatibility but ignored — the
+        # hashing algorithm treats every text the same way regardless of intended use.
         return [self._embed_one(text) for text in texts]
 
     def _embed_one(self, text: str) -> list[float]:

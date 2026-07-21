@@ -24,6 +24,12 @@ async def _refs(query: str, top_k: int = 5) -> list[str]:
         return [r.ref for r in results]
 
 
+async def _top_chunk_text(query: str) -> str:
+    async with async_session_factory() as session:
+        results = await retrieve(session, query=query, lang="ar", top_k=1)
+        return results[0].chunk_text
+
+
 @pytest.mark.asyncio
 async def test_as_samad_returns_al_ikhlas_not_al_isra():
     refs = await _refs("ما معنى الصمد؟")
@@ -50,10 +56,22 @@ async def test_verbatim_ayah_quote_returns_its_own_verse():
 @pytest.mark.asyncio
 async def test_al_fatil_definition_is_found_via_lexical_fallback():
     """Regression test for the specific bug: without the hybrid lexical candidate
-    fetch, this chunk never even entered the candidate pool (ranked >200th by raw
-    vector distance alone) and so no amount of reranking could surface it."""
-    refs = await _refs("ما معنى الفتيل")
-    assert refs[0] == "4:123-126"
+    fetch, a chunk defining "الفتيل" never even entered the candidate pool (ranked
+    >200th by raw vector distance alone) and so no amount of reranking could
+    surface it.
+
+    Asserts on chunk *content* rather than a pinned ref/chunk-id on purpose: Ibn
+    Kathir explains الفتيل at 4:49 (the fullest version, citing six scholars:
+    Ibn Abbas, Mujahid, Ikrimah, Ata, Al-Hasan, Qatadah) and cross-references it
+    briefly again at 17:71 and 4:124 ("قد تقدم..." / "has already been
+    mentioned..."). Pinning to one specific ref/chunk-id ties this test to
+    incidental chunk-boundary placement (verified to shift which of these three
+    the additive scorer ranks first after a chunking-algorithm change); asserting
+    the returned top chunk actually contains the defining phrase is the real
+    invariant and survives future re-chunking."""
+    top_text = await _top_chunk_text("ما معنى الفتيل")
+    assert "الفتيل" in top_text
+    assert "شق النواة" in top_text or "الخيط" in top_text
 
 
 @pytest.mark.asyncio

@@ -26,6 +26,10 @@ from src.text_utils import normalize_arabic
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.؟!؛])\s+")
 MIN_PASSAGE_WORDS = 4
 MIN_PASSAGE_SCORE = 0.5
+# item_count / word_count threshold for a passage to count as genuinely
+# list-shaped rather than merely containing a couple of incidental "، و"
+# conjunctions -- see the calibration note in select_best_passage().
+MIN_ENUMERATION_DENSITY = 0.08
 
 # "، و" — comma followed by the conjunction "و" ("and") — the standard connector
 # between items in an Arabic enumerated list ("...، وإقام الصلاة، وإيتاء الزكاة...").
@@ -110,6 +114,22 @@ def select_best_passage(chunks: list[RetrievedChunk], query: str) -> PassageSele
                 best_phrase_overlap = max(best_phrase_overlap, phrase_overlap)
 
             item_count = count_enumerated_items(passage_text)
+            passage_word_count = len(passage_text.split())
+            # A passage must be genuinely *list-shaped* -- not just contain a
+            # couple of "، و" separators somewhere -- to earn an enumeration bonus.
+            # Found in production: a long passage comparing the Prophet's eloquence
+            # to Musaylimah's ("بأقواله الركيكة... وأفعاله... وقرآنه...") has 4
+            # incidental "، و" conjunctions describing Musaylimah -- unrelated to
+            # the query -- while *also* containing a verbatim quote of the actual
+            # answer (a different verse, quoted as a rhetorical comparison)
+            # elsewhere in the same 113-word passage. That gave it item_count=4 and
+            # a false +1.2 bonus, letting it outrank the real source passage
+            # (which had no incidental enumeration at all) despite both being tied
+            # on raw lexical/phrase overlap. Density (item_count / word_count)
+            # cleanly separates the two: a real list like "بني الإسلام على خمس:
+            # شهادة... وإقام الصلاة... وإيتاء الزكاة..." scores ~0.14; the false
+            # positive above scored ~0.035.
+            is_list_shaped = item_count > 1 and (item_count / passage_word_count) >= MIN_ENUMERATION_DENSITY
             score = best_overlap + 2.0 * best_phrase_overlap
 
             # Enumeration bonuses are a tiebreaker among already-topically-relevant
@@ -118,13 +138,13 @@ def select_best_passage(chunks: list[RetrievedChunk], query: str) -> PassageSele
             # list (verified empirically: without this guard, an "أربعة أركان
             # الماء" passage with zero query overlap still out-scored the minimum
             # bar on enumeration shape alone for a completely unrelated query).
-            if best_overlap > 0:
-                if expected_count is not None and item_count > 1:
+            if best_overlap > 0 and is_list_shaped:
+                if expected_count is not None:
                     if item_count >= expected_count:
                         score += 3.0  # looks like a complete enumeration of the requested size
                     else:
                         score += 0.5 * (item_count / expected_count)  # partial credit, smaller boost
-                elif item_count > 1:
+                else:
                     # No explicit count detected in the query (e.g. "أركان الإسلام"
                     # with no "الخمسة") — still give a general, capped credit for
                     # passages that look like enumerations, since a list-shaped

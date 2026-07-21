@@ -1,0 +1,389 @@
+[
+  {
+    "qid": "A1",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=4 vs sum_b=4)"
+  },
+  {
+    "qid": "A2",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)"
+  },
+  {
+    "qid": "A3",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=15)"
+  },
+  {
+    "qid": "A4",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)"
+  },
+  {
+    "qid": "A5",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "BOTH_INSUFFICIENT",
+    "winner_mode": "BOTH_INSUFFICIENT",
+    "confidence": "high",
+    "reason": "both selections mostly irrelevant (sum_a=0, sum_b=1/15)"
+  },
+  {
+    "qid": "A6",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=13)"
+  },
+  {
+    "qid": "B1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)"
+  },
+  {
+    "qid": "B2",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)"
+  },
+  {
+    "qid": "B3",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=9)"
+  },
+  {
+    "qid": "B4",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=12)"
+  },
+  {
+    "qid": "B5",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)"
+  },
+  {
+    "qid": "B6",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)"
+  },
+  {
+    "qid": "C1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "A_BETTER",
+    "winner_mode": "minimum",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=10 vs sum_b=8)"
+  },
+  {
+    "qid": "C2",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)"
+  },
+  {
+    "qid": "C3",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=7 vs sum_b=7)"
+  },
+  {
+    "qid": "C4",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)"
+  },
+  {
+    "qid": "C5",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=13)"
+  },
+  {
+    "qid": "D1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=14)"
+  },
+  {
+    "qid": "D2",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=6 vs sum_b=6)"
+  },
+  {
+    "qid": "D3",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)"
+  },
+  {
+    "qid": "D4",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "A_BETTER",
+    "winner_mode": "minimum",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=7 vs sum_b=5)"
+  },
+  {
+    "qid": "D5",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=9)"
+  },
+  {
+    "qid": "E1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=10 vs sum_b=9)"
+  },
+  {
+    "qid": "E2",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "A_BETTER",
+    "winner_mode": "minimum",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=13 vs sum_b=10)"
+  },
+  {
+    "qid": "E3",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "B_BETTER",
+    "winner_mode": "minimum",
+    "confidence": "medium",
+    "reason": "system B has higher total relevance (sum_a=10 vs sum_b=12)"
+  },
+  {
+    "qid": "E4",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "A_BETTER",
+    "winner_mode": "current_default",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=14 vs sum_b=12)"
+  },
+  {
+    "qid": "E5",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)"
+  },
+  {
+    "qid": "F1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=13)"
+  },
+  {
+    "qid": "F2",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=13)"
+  },
+  {
+    "qid": "F3",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=10)"
+  },
+  {
+    "qid": "F4",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=14)"
+  },
+  {
+    "qid": "F5",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=14)"
+  },
+  {
+    "qid": "G1",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=5 vs sum_b=5)"
+  },
+  {
+    "qid": "G2",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "BOTH_INSUFFICIENT",
+    "winner_mode": "BOTH_INSUFFICIENT",
+    "confidence": "high",
+    "reason": "both selections mostly irrelevant (sum_a=0, sum_b=1/15)"
+  },
+  {
+    "qid": "G3",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "BOTH_INSUFFICIENT",
+    "winner_mode": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=1, sum_b=2/15)"
+  },
+  {
+    "qid": "G4",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "BOTH_INSUFFICIENT",
+    "winner_mode": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=2, sum_b=2/15)"
+  },
+  {
+    "qid": "G5",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "BOTH_INSUFFICIENT",
+    "winner_mode": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=2, sum_b=2/15)"
+  },
+  {
+    "qid": "H1",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=12)"
+  },
+  {
+    "qid": "H2",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "A_BETTER",
+    "winner_mode": "current_default",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=13 vs sum_b=11)"
+  },
+  {
+    "qid": "H3",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=10 vs sum_b=10)"
+  },
+  {
+    "qid": "H4",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=11)"
+  },
+  {
+    "qid": "H5",
+    "a_is_mode": "minimum",
+    "b_is_mode": "current_default",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)"
+  },
+  {
+    "qid": "H6",
+    "a_is_mode": "current_default",
+    "b_is_mode": "minimum",
+    "verdict": "EQUIVALENT",
+    "winner_mode": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)"
+  }
+]

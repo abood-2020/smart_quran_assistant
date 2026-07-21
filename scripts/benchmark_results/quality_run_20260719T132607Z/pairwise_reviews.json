@@ -1,0 +1,432 @@
+[
+  {
+    "qid": "A1",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=4 vs sum_b=4)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "A2",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "A3",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=15)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "A4",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "A5",
+    "verdict": "BOTH_INSUFFICIENT",
+    "confidence": "high",
+    "reason": "both selections mostly irrelevant (sum_a=0, sum_b=1/15)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": true,
+    "b_insufficient_evidence": true
+  },
+  {
+    "qid": "A6",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=13)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B1",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B2",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B3",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=9)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B4",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=12)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B5",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "B6",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "C1",
+    "verdict": "A_BETTER",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=10 vs sum_b=8)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "C2",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "C3",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=7 vs sum_b=7)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "C4",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=15)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "C5",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=13)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "D1",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=15 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "D2",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=6 vs sum_b=6)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "D3",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "D4",
+    "verdict": "A_BETTER",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=7 vs sum_b=5)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "D5",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=9)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "E1",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=10 vs sum_b=9)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "E2",
+    "verdict": "A_BETTER",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=13 vs sum_b=10)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "E3",
+    "verdict": "B_BETTER",
+    "confidence": "medium",
+    "reason": "system B has higher total relevance (sum_a=10 vs sum_b=12)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "E4",
+    "verdict": "A_BETTER",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=14 vs sum_b=12)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "E5",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=14 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "F1",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=13)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "F2",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=13)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "F3",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=9 vs sum_b=10)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "F4",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "F5",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=13 vs sum_b=14)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "G1",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=5 vs sum_b=5)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "G2",
+    "verdict": "BOTH_INSUFFICIENT",
+    "confidence": "high",
+    "reason": "both selections mostly irrelevant (sum_a=0, sum_b=1/15)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": true,
+    "b_insufficient_evidence": true
+  },
+  {
+    "qid": "G3",
+    "verdict": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=1, sum_b=2/15)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": true,
+    "b_insufficient_evidence": true
+  },
+  {
+    "qid": "G4",
+    "verdict": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=2, sum_b=2/15)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": true,
+    "b_insufficient_evidence": true
+  },
+  {
+    "qid": "G5",
+    "verdict": "BOTH_INSUFFICIENT",
+    "confidence": "medium",
+    "reason": "both selections mostly irrelevant (sum_a=2, sum_b=2/15)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": true,
+    "b_insufficient_evidence": true
+  },
+  {
+    "qid": "H1",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=12)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "H2",
+    "verdict": "A_BETTER",
+    "confidence": "medium",
+    "reason": "system A has higher total relevance (sum_a=13 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "H3",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=10 vs sum_b=10)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "H4",
+    "verdict": "EQUIVALENT",
+    "confidence": "low",
+    "reason": "comparable total relevance (sum_a=12 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "H5",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": false,
+    "b_has_irrelevant_or_misleading": false,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  },
+  {
+    "qid": "H6",
+    "verdict": "EQUIVALENT",
+    "confidence": "medium",
+    "reason": "comparable total relevance (sum_a=11 vs sum_b=11)",
+    "a_has_irrelevant_or_misleading": true,
+    "b_has_irrelevant_or_misleading": true,
+    "a_insufficient_evidence": false,
+    "b_insufficient_evidence": false
+  }
+]

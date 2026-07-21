@@ -132,6 +132,31 @@ def test_short_and_long_query_forms_select_same_evidence():
     assert len({s.text for s in selections}) == 1
 
 
+def test_sparse_incidental_conjunctions_do_not_win_enumeration_bonus():
+    """Regression for the production bug: a long passage that quotes the actual
+    answer verbatim (as a rhetorical comparison to an unrelated topic) must not
+    lose to a different passage whose only advantage is a few incidental "، و"
+    conjunctions describing something else entirely -- those aren't a real
+    enumeration relevant to the query, just sparse connectors in ordinary prose."""
+    correct_text = (
+        "( { الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم له ما في السماوات "
+        "وما في الأرض من ذا الذي يشفع عنده إلا بإذنه } )"
+    )
+    sparse_conjunctions_text = (
+        "علم أمره لا محالة ، بأقواله الركيكة التي ليست بفصيحة ، وأفعاله غير الحسنة بل القبيحة ، "
+        "وقرآنه الذي يخلد به في النار يوم الحسرة والفضيحة ، وكم من فرق بين قوله تعالى : "
+        "( { الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم له ما في السماوات وما في الأرض "
+        "من ذا الذي يشفع عنده إلا بإذنه } ) وبين هذيان مسيلمة الكذاب في كلامه الركيك جدا وأفعاله السيئة أيضا ."
+    )
+    chunks = [
+        make_chunk("2:255", correct_text),
+        make_chunk("10:17", sparse_conjunctions_text),
+    ]
+    selection = select_best_passage(chunks, "الله لا اله الا هو الحي القيوم لا تاخذه سنة ولا نوم")
+    assert selection is not None
+    assert selection.chunk.ref == "2:255"
+
+
 def test_no_passage_clears_bar_for_unrelated_query():
     chunks = [make_chunk("2:3", HADITH_TEXT)]
     selection = select_best_passage(chunks, "ما هو الترانزستور في الإلكترونيات؟")

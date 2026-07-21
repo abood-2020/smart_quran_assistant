@@ -1,0 +1,15 @@
+{
+  "total": 43,
+  "counts": {
+    "current_default": 2,
+    "minimum": 4,
+    "EQUIVALENT": 32,
+    "BOTH_INSUFFICIENT": 5
+  },
+  "percentages": {
+    "current_default": 4.651162790697675,
+    "minimum": 9.30232558139535,
+    "EQUIVALENT": 74.4186046511628,
+    "BOTH_INSUFFICIENT": 11.627906976744185
+  }
+}

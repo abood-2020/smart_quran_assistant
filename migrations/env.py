@@ -7,7 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncEngine, create_async_engine
 from alembic import context
 from src.config import get_settings
 from src.db.base import Base
-from src.db.models import CatalogItem, RagChunk, RagDocument  # noqa: F401 — registers models on Base.metadata
+from src.db.models import CatalogItem, RagChunk, RagDocument, TafsirChunkRecord  # noqa: F401 — registers models on Base.metadata
 
 config = context.config
 config.set_main_option("sqlalchemy.url", get_settings().database_url)
