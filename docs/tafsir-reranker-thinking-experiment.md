@@ -207,7 +207,23 @@ inconsistent round of subjective judgment.
 | Both insufficient | 5 | 11.6% |
 
 **Minimum equivalent-or-better: 36/43 = 83.7%** — below the task's
-suggested 90% threshold. No severe quality failure was flagged in any
+suggested 90% threshold. No severe quality failure was flSummary
+I ran the full 43-question quality validation as specified. Full report: docs/tafsir-reranker-thinking-experiment.md. Key findings:
+
+Decision: NEEDS_MORE_VALIDATION (not SAFE_TO_CONSIDER, not QUALITY_RISK_FOUND)
+
+Speed: minimum is ~8.4x faster (median 1.57s vs 14.94s), lower variance, and perfectly reliable — 0 failures, 0 retries across all 130 real calls in both modes.
+Which evidence gets picked: essentially equivalent or slightly better for minimum (Precision@5, human relevance totals, sufficient-evidence rate all marginally favor it).
+How it gets ordered: current/default is measurably better — NDCG@5 dropped 6.8% relative, MRR dropped 8.2% relative for minimum, both exceeding the task's own 2% acceptance ceiling.
+Blind review: minimum rated equivalent-or-better in 83.7% of questions — just under the suggested 90% bar.
+Safety: clean — both modes handled all 5 genuinely-unsupported questions identically and correctly (never fabricated false evidence sufficiency), and no critical category showed material regression.
+Important caveat, stated prominently in the report: all "human" relevance labeling and blind review were done by me (Claude), not an independent human reviewer — no separate human was available in this environment. This is disclosed throughout, not buried.
+
+76 new tests added (all passing), full suite at 669 passed / same 4 pre-existing unrelated failures, .env untouched (hash-verified), no commit/push/staging.
+
+No production Thinking configuration was changed. Minimum Thinking was evaluated only. The application continues to use its original model-default dynamic Thinking behavior until the user reviews the expanded quality evidence and explicitly approves a separate production adoption task.
+
+agged in any
 question (no case where one mode introduced dangerously misleading
 evidence the other avoided). The 5 "both insufficient" cases were all
 genuinely unsupported questions (`G2`–`G5`, and `A5` — see below), where

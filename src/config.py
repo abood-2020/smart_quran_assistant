@@ -199,6 +199,41 @@ class Settings(BaseSettings):
     generation_input_cost_per_million: float | None = None
     generation_output_cost_per_million: float | None = None
 
+    # --- Quran page images (src/quran_pages.py, src/quran_pages_router.py) -----
+    # Pre-generated page images served through Google Cloud CDN — the backend
+    # only ever returns the URL, never the image bytes. Empty by default
+    # (feature unconfigured; both endpoints return HTTP 500 until set),
+    # matching this file's existing convention for every other
+    # optionally-configured provider (e.g. google_cloud_project above) rather
+    # than failing Settings() construction outright for every deployment that
+    # doesn't need this feature yet.
+    quran_pages_cdn_base_url: str = ""
+    quran_total_pages: int = 604
+
+    @field_validator("quran_pages_cdn_base_url")
+    @classmethod
+    def _normalize_quran_pages_cdn_base_url(cls, value: str) -> str:
+        """Strips any trailing slash so build_page_image_url's single '/'
+        join never produces 'https://cdn.example.com/pages//page-001.webp'."""
+        return value.rstrip("/")
+
+    @field_validator("quran_total_pages")
+    @classmethod
+    def _positive_quran_total_pages(cls, value: int) -> int:
+        if value <= 0:
+            raise ValueError("quran_total_pages must be positive")
+        return value
+
+    @model_validator(mode="after")
+    def _quran_pages_cdn_https_in_production(self) -> "Settings":
+        if (
+            self.env == "production"
+            and self.quran_pages_cdn_base_url
+            and not self.quran_pages_cdn_base_url.startswith("https://")
+        ):
+            raise ValueError("quran_pages_cdn_base_url must use HTTPS when env='production'")
+        return self
+
     @field_validator("request_max_body_bytes", "request_max_book_ids", "request_max_top_k")
     @classmethod
     def _positive_request_limits(cls, value: int) -> int:

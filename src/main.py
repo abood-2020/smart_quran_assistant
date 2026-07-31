@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from src.assistant.router import router as assistant_router
 from src.config import get_settings
 from src.health.router import router as health_router
+from src.quran_pages_router import router as quran_pages_router
 from src.security.http_middleware import MaxBodySizeMiddleware, SecurityHeadersMiddleware
 from src.tafsir_router import router as tafsir_router
 
@@ -35,3 +36,4 @@ if _cors_origins:
 app.include_router(health_router)
 app.include_router(assistant_router)
 app.include_router(tafsir_router)
+app.include_router(quran_pages_router)
